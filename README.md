@@ -14,7 +14,7 @@ This data exploration project dives deeper into analyzing specific trends within
 
 ## 📈 Dashboard Preview
 
-![Sales Dashboard](dashboard-preview.png)
+(https://public.tableau.com/app/profile/philip.nguyen5811/viz/CompleteDentalutilization/Dashboard13)
 
 ## 🔍 Key Insights
 - [Add your first finding here]
