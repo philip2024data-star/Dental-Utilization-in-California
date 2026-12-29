@@ -13,7 +13,7 @@ This data exploration project dives deeper into analyzing specific trends within
 - Google Big Query
 
 ## 📈 Dashboard Preview
-
+https://github.com/philip2024data-star/Dental-Utilization-in-California/blob/main/Dashboard-previewcalifornia.png
 (https://public.tableau.com/app/profile/philip.nguyen5811/viz/CompleteDentalutilization/Dashboard13)
 
 ## 🔍 Key Insights
