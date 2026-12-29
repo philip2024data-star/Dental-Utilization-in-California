@@ -9,7 +9,7 @@ This data exploration project dives deeper into analyzing specific trends within
 
 ## 🛠️ Tools Used
 - Tableau
-- Excel
+- Google Sheets
 - Google Big Query
 
 ## 📈 Dashboard Preview
