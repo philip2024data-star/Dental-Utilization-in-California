@@ -16,14 +16,18 @@ This data exploration project dives deeper into analyzing specific trends within
 - Google Sheets
 - Google Big Query
 
+## 📊 Data Gathering
+- Data regarding "Dental Utilization By Provider" was provided through the Official Government Data Source using the three previous years files -> https://catalog.data.gov/dataset/dental-utilization-by-provider?from_hint=eyJxIjoiZGVudGFsIn0=&utm_source=chatgpt.com
+
+## 🤖 Data Transformation and Cleaning
+- Three separate datasets 2022, 2023, and 2024 was cleaned utilizing Google Big Query SQL function with the following code to eliminate any insignificant values
+
+
+
 ## 📈 Dashboard Preview
 ![Dental Utilization Dashboard Preview](https://github.com/philip2024data-star/Dental-Utilization-in-California/blob/main/Dashboard-previewcalifornia.png) 
 Interactive Dashboard link -> (https://public.tableau.com/app/profile/philip.nguyen5811/viz/CompleteDentalutilization/Dashboard13)
 
-## 🔍 Key Insights
-- [Add your first finding here]
-- [Add your second finding here]
-- [Add your third finding here]
 
 ## 📂 Project Files
 - [Download Tableau Workbook](Sales_Dashboard.twbx)
