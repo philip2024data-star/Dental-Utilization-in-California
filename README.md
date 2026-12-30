@@ -68,6 +68,13 @@ ORDER BY `RENDERING NPI`;
 ![Dental Utilization Dashboard Preview](https://github.com/philip2024data-star/Dental-Utilization-in-California/blob/main/Dashboard-previewcalifornia.png) 
 Interactive Dashboard link -> (https://public.tableau.com/app/profile/philip.nguyen5811/viz/CompleteDentalutilization/Dashboard13)
 
+## 🔎 Findings
+- Data Dashboard was fabricated using Tableau incorporating an interactive feature in dynamic year and type of service changes. Based on the chart "Provider Total User and Service Counts" we are able to identify top providers regarding different services each year. Based on year 2024, provider "Shetty Kishore V" was identified as the top provider in majority of categories.
+- From the table "Comparing Delivery Systems FFS, GMC, HPSM, PHP in Years 2022-2024" we find the most impactful Medicaid delivery system was FFS.
+- Lastly from the graph "Preventative vs. Treatment Services Counts Ages 0-20 years old" and "Preventative vs. Treatment Services Counts in Ages 21+ Years Old", we found that younger patients between ages 0-20 are receiving more preventative services compared to adults over the age of 20 ratio wise.
+
+## 🧐 Analyst
+
 
 ## 📂 Project Files
 - [Download Tableau Workbook](Sales_Dashboard.twbx)
