@@ -59,7 +59,8 @@ WHERE
 
 ORDER BY `RENDERING NPI`;
 ```
-- With Google Sheets, basic filtering was done to ensure data consistency. New tables was also formed to 
+- With Google Sheets, basic filtering was done to ensure data consistency. New tables created based on total sum of services/users/treatments based on year and delivery systems.
+- ![Preview Google Sheets Screenshot](https://github.com/philip2024data-star/Dental-Utilization-in-California/blob/main/2022-2024dentalpreview%20google%20sheets.png)
 
 
 ## 📈 Dashboard Preview
