@@ -20,8 +20,46 @@ This data exploration project dives deeper into analyzing specific trends within
 - Data regarding "Dental Utilization By Provider" was provided through the Official Government Data Source using the three previous years files -> https://catalog.data.gov/dataset/dental-utilization-by-provider?from_hint=eyJxIjoiZGVudGFsIn0=&utm_source=chatgpt.com
 
 ## 🤖 Data Transformation and Cleaning
-- Three separate datasets 2022, 2023, and 2024 was cleaned utilizing Google Big Query SQL function with the following code to eliminate any insignificant values
+- Three separate datasets 2022, 2023, and 2024 was cleaned utilizing Google Big Query SQL function with the following code to eliminate any insignificant values. Files were stored as .csv files and imported into google sheets for further transformation.
+```sql
+SELECT
+`RENDERING NPI`,
+`PROVIDER LEGAL NAME`,
+`CALENDAR YEAR`,
+`DELIVERY SYSTEM`,
+`PROVIDER TYPE`,
+`AGE GROUP`,
+`ADV USER CNT`,
+`ADV SVC CNT`,
+`PREV USER CNT`,
+`PREV SVC CNT`,
+`TXMT USER CNT`,
+`TXMT SVC CNT`,
+`EXAM USER CNT`,
+`EXAM SVC CNT`
 
+
+-- ONLY SELECTING COLUMNS RELEVANT TO DATA, REMOVING ANNOTATIONS SIGNIFYING LITTLE OR NEGLIGIBLE DATA POINTS
+
+
+FROM `lofty-seer-518115-c5.Dental_Utilization_By_Provider.2024`
+WHERE
+ `ADV USER CNT` IS NOT NULL
+    AND `ADV SVC CNT` IS NOT NULL
+    AND `PREV USER CNT` IS NOT NULL
+    AND `PREV SVC CNT` IS NOT NULL
+    AND `TXMT USER CNT` IS NOT NULL
+    AND `TXMT SVC CNT` IS NOT NULL
+    AND `EXAM USER CNT` IS NOT NULL
+    AND `EXAM SVC CNT` IS NOT NULL
+
+
+-- REMOVING POINTS THAT ARE EMPTY FILTERING WITH NULL WHICH ARE ALSO ASSOCIATED WITH ANNOTATION VALUES '1' OR '2'
+
+
+ORDER BY `RENDERING NPI`;
+```
+- With Google Sheets, basic filtering was done to ensure data consistency. New tables was also formed to 
 
 
 ## 📈 Dashboard Preview
