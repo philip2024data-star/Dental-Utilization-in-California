@@ -1,11 +1,15 @@
 # Dental-Utilization-in-California
-This data exploration project dives deeper into analyzing specific trends within California’s medicaid network of providers. These providers and services categorized into type of coverage delivery systems, services, and age groups.
+This data exploration project dives deeper into analyzing specific trends within California’s Medicaid network of providers. These providers and services categorized into type of coverage delivery systems, services, and age groups. Stakeholder's want to know how can we improve increased dental utilizations amongst population based on previous years. This includes reducing costs on treatment services, understanding which delivery system has the most impact, and gathering real testimonies on strategies from providers in how they managed high patient populations. 
+
+## 🗝️ Key Questions
+- Who are the most utilized providers and how are their patient flow?
+- What is the most prominent delivery system amongst medicaid.
+- How do we decrease treatment costs overall?
 
 ## 🎯 Objectives
 - Assess provider network performance by identifying high-volume providers and examining differences in patient reach and service volume.
-- Monitor program trends over time to evaluate changes in dental utilization in different age groups
-- Evaluate delivery system performance by comparing dental service utilization across Medi-Cal delivery systems
-
+- Monitor program trends over time to evaluate changes in dental utilization in different age groups and also comparing types of amongst them. 
+- Evaluate delivery system performance by comparing dental service utilization across Medi-Cal delivery systems.
 
 ## 🛠️ Tools Used
 - Tableau
