@@ -61,6 +61,7 @@ ORDER BY `RENDERING NPI`;
 ```
 - With Google Sheets, basic filtering was done to ensure data consistency. New tables created based on total sum of services/users/treatments based on year and delivery systems.
 - ![Preview Google Sheets Screenshot](https://github.com/philip2024data-star/Dental-Utilization-in-California/blob/main/2022-2024dentalpreview%20google%20sheets.png)
+- Link to tables -> https://docs.google.com/spreadsheets/d/1jaSlDEg20uTkguQOB4512MtM5d-8fbn3DnGr9NJRQWg/edit?usp=sharing 
 
 
 ## 📈 Dashboard Preview
