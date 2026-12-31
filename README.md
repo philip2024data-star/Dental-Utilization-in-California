@@ -73,18 +73,12 @@ Interactive Dashboard link -> (https://public.tableau.com/app/profile/philip.ngu
 - From the table "Comparing Delivery Systems FFS, GMC, HPSM, PHP in Years 2022-2024" we find the most impactful Medicaid delivery system was FFS.
 - Lastly from the graph "Preventative vs. Treatment Services Counts Ages 0-20 years old" and "Preventative vs. Treatment Services Counts in Ages 21+ Years Old", we found that younger patients between ages 0-20 are receiving more preventative services compared to adults over the age of 20 ratio wise.
 
-## 🧐 Analyst
-
-
-## 📂 Project Files
-- [Download Tableau Workbook](Sales_Dashboard.twbx)
-- [View Dashboard Screenshot](dashboard-preview.png)
-- [View Dataset](sales_data.csv)
-
-## 🔗 Interactive Dashboard
-[View my Tableau Public Dashboard](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE)
+## 🧐 Analyst and Reccomendations
+- Initiatives stakeholders should take before finalizing decisive decisions: contacting high patient based providers will allow for proper testimonies in their strategies on managing patient bases. 
+- Focusing on FFS, we may allocate most of our resources into FFS as it has the most impact or see why patient bases are gravitating towards FFS then other delivery systems. This may be done through surveys taken before dental appointments when gathering insurance information.
+- Because younger age groups tend to have more preventative care, we may find certain application that can be related to adult care to lower treatment service numbers. Start by initializing preventative recommendations to parents of children, stressing the importance of preventative care through brochures, dual conversation in child and parent dental care, or easier appointment set up to persuade exam visits. 
 
 ## 👤 Author
-Your Name
+Philip Nguyen
 
 [GitHub Profile](PASTE_YOUR_GITHUB_PROFILE_LINK_HERE)
