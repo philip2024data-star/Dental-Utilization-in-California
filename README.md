@@ -81,4 +81,4 @@ Interactive Dashboard link -> (https://public.tableau.com/app/profile/philip.ngu
 ## 👤 Author
 Philip Nguyen
 
-[GitHub Profile](PASTE_YOUR_GITHUB_PROFILE_LINK_HERE)
+[GitHub Profile](https://github.com/philip2024data-star)
